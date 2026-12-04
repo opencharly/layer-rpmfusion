@@ -51,7 +51,7 @@ there lets `localpkg_gpgcheck=1` verify the release rpms for real.
 - `charly.yml` — the `rpmfusion:` candy entity (the key-import + verified-install
   command step and the `check:` probes) and the embedded `rpmfusion-skill:`
   skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
